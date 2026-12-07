@@ -1,20 +1,20 @@
 {
   "package_id": "Aspose.Imaging",
-  "resolved_version": "26.11.0",
-  "nupkg_sha256": "1bd9fc523316d46f203e780cbf122be8627ac521552a72a06c01f215e52678ad",
+  "resolved_version": "26.12.0",
+  "nupkg_sha256": "c1bb5a57af058da9588dd9645a0f99b6ef1c096b4b9cc077133a49a7690a714f",
   "selected_target_framework": "netstandard2.0",
-  "dll_path": "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261130-181715/extracted/imaging/primary/lib/netstandard2.0/Aspose.Imaging.dll",
-  "xml_path": "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261130-181715/extracted/imaging/primary/lib/netstandard2.0/Aspose.Imaging.xml",
+  "dll_path": "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261207-182205/extracted/imaging/primary/lib/netstandard2.0/Aspose.Imaging.dll",
+  "xml_path": "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261207-182205/extracted/imaging/primary/lib/netstandard2.0/Aspose.Imaging.xml",
   "xml_warning": null,
   "dependency_count": 5,
   "dependency_paths": [
-    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261130-181715/packages/imaging/deps/System.Text.Encoding.CodePages.7.0.0.nupkg",
-    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261130-181715/packages/imaging/deps/System.Memory.4.5.5.nupkg",
-    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261130-181715/packages/imaging/deps/System.Runtime.CompilerServices.Unsafe.6.0.0.nupkg",
-    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261130-181715/packages/imaging/deps/Newtonsoft.Json.13.0.1.nupkg",
-    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261130-181715/packages/imaging/deps/System.Drawing.Common.6.0.0.nupkg"
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261207-182205/packages/imaging/deps/System.Text.Encoding.CodePages.7.0.0.nupkg",
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261207-182205/packages/imaging/deps/System.Memory.4.5.5.nupkg",
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261207-182205/packages/imaging/deps/System.Runtime.CompilerServices.Unsafe.6.0.0.nupkg",
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261207-182205/packages/imaging/deps/Newtonsoft.Json.13.0.1.nupkg",
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261207-182205/packages/imaging/deps/System.Drawing.Common.6.0.0.nupkg"
   ],
-  "api_catalog_path": "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261130-181715/catalog/imaging/api-catalog.json",
+  "api_catalog_path": "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-imaging-20261207-182205/catalog/imaging/api-catalog.json",
   "namespace_count": 2,
   "matched_plugin_namespaces": [],
   "unmatched_patterns": [

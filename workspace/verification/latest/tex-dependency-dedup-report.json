@@ -1,16 +1,27 @@
 {
   "family": "tex",
-  "total_input_paths": 5,
-  "kept_count": 5,
-  "excluded_count": 0,
+  "total_input_paths": 9,
+  "kept_count": 8,
+  "excluded_count": 1,
   "dedup_by": "assembly_simple_name",
   "kept": [
-    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261215-002623/extracted/tex/resolved-libs/System.Drawing.Common.dll",
-    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261215-002623/extracted/tex/resolved-libs/System.Security.Permissions.dll",
-    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261215-002623/extracted/tex/resolved-libs/System.Security.AccessControl.dll",
-    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261215-002623/extracted/tex/resolved-libs/System.Text.Encoding.CodePages.dll",
-    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261215-002623/extracted/tex/resolved-libs/System.Runtime.CompilerServices.Unsafe.dll"
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261221-140948/extracted/tex/resolved-libs/System.Drawing.Common.dll",
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261221-140948/extracted/tex/resolved-libs/System.Security.Permissions.dll",
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261221-140948/extracted/tex/resolved-libs/System.Security.AccessControl.dll",
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261221-140948/extracted/tex/resolved-libs/System.Text.Encoding.CodePages.dll",
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261221-140948/extracted/tex/resolved-libs/System.Runtime.CompilerServices.Unsafe.dll",
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261221-140948/extracted/tex/resolved-libs/System.Memory.dll",
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261221-140948/extracted/tex/resolved-libs/System.Buffers.dll",
+    "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261221-140948/extracted/tex/resolved-libs/System.Numerics.Vectors.dll"
   ],
-  "excluded": [],
+  "excluded": [
+    {
+      "assembly_name": "System.Runtime.CompilerServices.Unsafe",
+      "excluded_path": "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261221-140948/extracted/tex/resolved-libs/System.Runtime.CompilerServices.Unsafe.dll",
+      "kept_path": "/home/runner/work/lowcode-example-generator/lowcode-example-generator/workspace/runs/discovery-tex-20261221-140948/extracted/tex/resolved-libs/System.Runtime.CompilerServices.Unsafe.dll",
+      "same_file": true,
+      "reason": "duplicate_assembly_name"
+    }
+  ],
   "conflicts": []
 }
